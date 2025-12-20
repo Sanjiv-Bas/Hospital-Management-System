@@ -385,7 +385,6 @@ INSERT INTO insurance VALUES ('INS052', 'P055','Tricare', 'Inactive');
 
 --  Patient & Doctor Insights
 -- Scenario: The hospital admin wants to know how many patients each doctor has treated.
-select * from appointments;
 select doctors.doctor_id, doctors.doctor_name, COUNT(DISTINCT Appointments.patient_id) as Patients_Treated
 from doctors
 inner join appointments on doctors.doctor_id = appointments.doctor_id
@@ -531,3 +530,4 @@ inner join billing on billing.patient_id =patients.patient_id
 inner join prescription on prescription.patient_id = patients.patient_id;
 
 select * from hospital;
+
